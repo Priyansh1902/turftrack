@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-carbon-700;
+  }
+  body {
+    @apply bg-carbon-900 text-white;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10;
+  }
+  
+  .glass-strong {
+    @apply bg-white/10 backdrop-blur-2xl border border-white/20;
+  }
+  
+  .neon-glow {
+    box-shadow: 0 0 20px currentColor;
+  }
+  
+  .neon-text {
+    text-shadow: 0 0 10px currentColor;
+  }
+}
+
+.mapboxgl-map {
+  font-family: inherit;
+}
+
+.mapboxgl-ctrl-attrib {
+  @apply text-xs opacity-50;
+}
+
+.mapboxgl-popup-content {
+  @apply glass-strong rounded-lg p-4 text-white;
+}
+
+.mapboxgl-popup-tip {
+  display: none;
+}
